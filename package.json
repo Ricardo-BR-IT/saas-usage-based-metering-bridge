@@ -1,0 +1,10 @@
+{
+  "name": "@ricardo-br-it/saas-usage-based-metering-bridge",
+  "version": "1.0.0",
+  "description": "Ingests high-frequency token/API events and syncs aggregated usage records cleanly into Stripe Billing Meters.",
+  "main": "index.js",
+  "bin": {
+    "saas-usage-based-metering-bridge": "./index.js"
+  },
+  "license": "MIT"
+}

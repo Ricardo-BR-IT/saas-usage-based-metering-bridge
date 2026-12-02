@@ -1,0 +1,14 @@
+name: 'SaaS Usage-Based Metering Bridge'
+description: 'Ingests high-frequency token/API events and syncs aggregated usage records cleanly into Stripe Billing Meters.'
+author: 'Ricardo-BR-IT'
+branding:
+  icon: 'zap'
+  color: 'purple'
+inputs:
+  target_payload:
+    description: 'JSON or URL payload to process'
+    required: false
+    default: '{}'
+runs:
+  using: 'node20'
+  main: 'index.js'
